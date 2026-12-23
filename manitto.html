@@ -443,6 +443,36 @@ body.screen-shake { animation: screenShake .52s linear; }
 }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
 
+/* 프로젝터·가로형 태블릿(높이가 낮은 화면)에서는 12명 얼굴 4×3 무대가 한 화면에 들어오게 압축 */
+@media (min-width: 700px) and (max-height: 860px) {
+  body { padding-top: max(6px, env(safe-area-inset-top)); }
+  .lights { padding: 2px 0 3px; }
+  header { margin-bottom: 4px; }
+  header h1 { font-size: 26px; }
+  .sub { font-size: 12px; margin-top: 1px; }
+  .nav-tabs { margin: 6px 0 3px; }
+  .nav-btn { min-height: 38px; font-size: 15px; }
+  .sync-bar { padding-bottom: 3px; font-size: 11px; }
+  .play-top { margin-bottom: 4px; }
+  .board { padding: 10px 14px; margin-bottom: 8px; border-radius: 16px; }
+  .presenter-bar { margin-bottom: 4px; }
+  .presenter-title { font-size: 18px; }
+  .seg { margin-bottom: 6px; padding: 4px; }
+  .seg button { min-height: 36px; font-size: 14px; }
+  .stage-banner { padding: 5px 10px; margin-bottom: 6px; }
+  .stage-banner strong { font-size: 19px; }
+  .stage-banner span { font-size: 12px; margin-top: 2px; }
+  .stage-area { padding-top: 18px; }
+  .card-grid { max-width: 560px; gap: 6px; }
+  .stage-card { min-height: 100px; padding: 5px 4px 3px; gap: 2px; font-size: 16px; border-radius: 14px; }
+  .stage-card .ava { width: 54px; height: 54px; font-size: 22px; border-width: 2.5px; }
+  .stage-card .card-badge { min-height: 15px; font-size: 12px; }
+  .stage-card .card-mark { font-size: 30px; right: 2px; top: 2px; }
+  .actions-row { margin-top: 6px; }
+  .actions-row .btn-big { min-height: 44px; font-size: 17px; }
+  #stageBoard .helper { display: none; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .bulb, .confetti, .spark, .boom, .boom-core { animation: none !important; }
 }
